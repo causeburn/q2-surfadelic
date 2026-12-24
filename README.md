@@ -8,7 +8,7 @@ Carve a glassy wave with the click wheel, launch off the lip, spin, grab, and ge
 
 <p align="center">
   <img src="docs/golden-wave.png" width="375" alt="Surfing the golden wave at the pier with a full boost meter">
-  <img src="docs/boost.png" width="375" alt="A boosted 360 above the pier, trailing a rainbow">
+  <img src="docs/new-best.png" width="375" alt="A 405 spin over palm bay as the wave pulses rainbow for a new best score">
 </p>
 
 - Two events, score attack and distance: three minutes, then earn extra time by beating the goal
